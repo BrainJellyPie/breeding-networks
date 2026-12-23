@@ -1,0 +1,11 @@
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+torch==2.16.0
+scikit-learn==1.9.1
+cma==4.6.0
+pymoo==0.6.2
+nevergrad==1.0.12
+optuna==5.1.0
+pyarrow==27.0.0
+requests==2.34.2
